@@ -1,0 +1,7 @@
+.list {
+  max-height: 55vh;
+  overflow-y: auto;
+}
+.noteList {
+  max-width: 500px;
+}
