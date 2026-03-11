@@ -1,0 +1,32 @@
+.noteItem {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 8px;
+  margin-bottom: 10px;
+  max-width: 500px;
+}
+
+.noteItem h3 {
+  margin: 0 0 8px 0;
+}
+
+.noteItem p {
+  margin: 0 0 12px 0;
+  word-break: break-word;
+  max-height: 86px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.buttons button {
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+}

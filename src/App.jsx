@@ -1,13 +1,16 @@
 import "./App.css";
 import Header from "./components/header";
-import Main from "./components/main";
 import Footer from "./components/footer";
+import Main from "./components/main";
+import NoteList from "./components/noteList";
 
 function App() {
   return (
     <div>
       <Header />
-      <Main />
+      <Main>
+        <NoteList />
+      </Main>
       <Footer />
     </div>
   );

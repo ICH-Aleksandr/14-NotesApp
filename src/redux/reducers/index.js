@@ -7,7 +7,7 @@ const initialState = {
 const handlers = {
   [ADD_NOTE]: (state, action) => ({
     ...state,
-    notes: [...state.notes, action.payload],
+    notes: [action.payload, ...state.notes],
   }),
 
   [UPDATE_NOTE]: (state, action) => ({
