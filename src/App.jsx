@@ -1,9 +1,14 @@
 import "./App.css";
-// import { useState } from "react";
-// import { connect } from "react-redux";
+import Header from "./components/header";
+import Footer from "./components/footer";
 
 function App() {
-  return <div></div>;
+  return (
+    <div>
+      <Header />
+      <Footer />
+    </div>
+  );
 }
 
 export default App;

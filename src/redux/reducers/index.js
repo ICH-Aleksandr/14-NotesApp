@@ -1,7 +1,7 @@
 const initialState = {
   todos: [],
 };
-const todoReducer = (state, action) => {
+const todoReducer = (state = initialState, action) => {
   return state;
 };
 
